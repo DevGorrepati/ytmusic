@@ -1,0 +1,23 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Audio files — don't commit downloaded music
+youtube-music/
+*.mp3
+*.m4a
+*.webm
+*.mp4
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+*.err
+
+# systemd overrides
+*.plist

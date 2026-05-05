@@ -1,0 +1,13 @@
+[Unit]
+Description=YTMusic Server
+After=network.target
+
+[Service]
+User=pi
+WorkingDirectory=/home/pi/ytmusic
+ExecStart=/home/pi/ytmusic/venv/bin/python /home/pi/ytmusic/app.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
